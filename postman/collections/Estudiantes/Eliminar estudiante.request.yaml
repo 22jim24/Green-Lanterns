@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:5251/api/estudiantes/70112233
+method: DELETE
+order: 13000

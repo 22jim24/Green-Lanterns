@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/api/productos/1"
+method: DELETE
+headers:
+  Authorization: Bearer {{tokenUsuario}}
+order: 6000

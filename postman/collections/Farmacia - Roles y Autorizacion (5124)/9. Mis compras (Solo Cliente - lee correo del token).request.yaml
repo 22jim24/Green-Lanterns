@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/api/clientes/mis-compras"
+method: GET
+headers:
+  Authorization: Bearer {{tokenUsuario}}
+order: 9000

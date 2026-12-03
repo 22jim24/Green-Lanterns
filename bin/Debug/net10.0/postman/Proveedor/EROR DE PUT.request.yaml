@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:5124/api/Proveedores/ProveedorFantasma
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"nombreProveedor\": \"Proveedor Fantasma\",\r
+
+    \  \"telefonoProveedor\": \"91122LÑ\",\r
+
+    \  \"direccionProveedor\": \"Av. Principal 4567\"\r
+
+    }"
+order: 9000

@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:5124/api/Proveedores/Bayer
+method: GET
+order: 6000

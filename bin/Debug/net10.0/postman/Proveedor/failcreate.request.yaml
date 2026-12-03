@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:5124/api/Proveedores/
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"nombreProveedor\": \"Medifarma\",\r
+
+    \  \"telefonoProveedor\": \"944556677\",\r
+
+    \  \"direccionProveedor\": \"Av. Javier Prado Este 1234\"\r
+
+    }"
+order: 7000

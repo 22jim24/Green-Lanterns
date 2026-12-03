@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://localhost:5251/api/estudiantes/70112233
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"nombre\": \"Ana Torres\",\r
+
+    \    \"nota\": 14,\r
+
+    \    \"correo\": \"maria@idat.edu.pe\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 12000

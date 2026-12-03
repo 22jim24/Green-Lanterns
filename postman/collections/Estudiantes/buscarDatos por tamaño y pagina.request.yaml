@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:5251/api/estudiantes/buscar?tamano=2&pagina=2
+method: GET
+queryParams:
+  tamano: "2"
+  pagina: "2"
+order: 8000

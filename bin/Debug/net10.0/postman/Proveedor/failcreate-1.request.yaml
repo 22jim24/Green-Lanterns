@@ -1,0 +1,16 @@
+$kind: http-request
+name: failcreate
+url: http://localhost:5124/api/Proveedores/
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"nombreProveedor\": \"Ab\",\r
+
+    \  \"telefonoProveedor\": \"12345678A\",\r
+
+    \  \"direccionProveedor\": \"Calle 1\"\r
+
+    }"
+order: 8000

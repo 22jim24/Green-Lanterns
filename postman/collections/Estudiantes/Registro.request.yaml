@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:5251/api/auth/registro
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"correo\": \"ana@idat.edu.pe\",\r
+
+    \    \"clave\": \"clave123\"\r
+
+    }"
+order: 14000

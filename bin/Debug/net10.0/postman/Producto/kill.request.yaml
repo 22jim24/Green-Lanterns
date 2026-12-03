@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:5124/api/Producto/Cloroformo
+method: DELETE
+order: 5000

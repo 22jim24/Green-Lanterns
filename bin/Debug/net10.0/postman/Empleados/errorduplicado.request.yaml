@@ -1,0 +1,21 @@
+$kind: http-request
+url: http://localhost:5124/api/Empleados
+method: POST
+body:
+  type: json
+  content: "  {        \r
+
+    \        \"dni\": \"73216549\",\r
+
+    \        \"nombre\": \"Jorge\",\r
+
+    \        \"apellido\": \"Vargas\",\r
+
+    \        \"correo\": \"jorge@farmaco.com\",\r
+
+    \        \"telefono\": \"987555666\",\r
+
+    \        \"cargo\": \"CAJERO\"\r
+
+    \    }"
+order: 8000

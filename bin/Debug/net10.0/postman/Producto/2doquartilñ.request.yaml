@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:5124/api/producto/buscar?pagina=2&tamano=2
+method: GET
+queryParams:
+  pagina: "2"
+  tamano: "2"
+order: 10000

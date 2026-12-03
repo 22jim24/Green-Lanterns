@@ -1,0 +1,21 @@
+$kind: http-request
+url: http://localhost:5124/api/Cliente
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"dni\": \"123\",\r
+
+    \  \"nombre\": \"1wa\",\r
+
+    \  \"apellido\": \"ae\",\r
+
+    \  \"correo\": \"sin-arroba\",\r
+
+    \  \"telefono\": \"999\",\r
+
+    \  \"puntosConseguidos\": -20\r
+
+    }"
+order: 8000

@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/api/auth/yo"
+method: GET
+headers:
+  Authorization: Bearer {{tokenUsuario}}
+order: 5000

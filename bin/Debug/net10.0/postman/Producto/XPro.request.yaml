@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://localhost:5124/api/Producto/Paracetamol
+method: GET
+body:
+  type: text
+  content: ""
+settings: {}
+order: 2000

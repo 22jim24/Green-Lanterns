@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:5124/api/Proveedores/Distribuidora FarmaSur
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"nombreProveedor\": \"Distribuidora FarmaSur\",\r
+
+    \  \"telefonoProveedor\": \"912345678\",\r
+
+    \  \"direccionProveedor\": \"Av. Salvador Allende 1200, Lima\"\r
+
+    }"
+order: 4000

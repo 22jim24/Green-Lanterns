@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://localhost:5251/api/estudiantes/72451234/evaluaciones
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 9000

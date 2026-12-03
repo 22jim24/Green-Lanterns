@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://localhost:5251/api/estudiantes/mis-notas
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 17000

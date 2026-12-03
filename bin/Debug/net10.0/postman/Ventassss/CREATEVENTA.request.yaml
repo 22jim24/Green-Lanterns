@@ -1,0 +1,27 @@
+$kind: http-request
+url: http://localhost:5124/api/Ventas
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"clienteDni\": \"72451234\",\r
+
+    \  \"idVenta\": 5,\r
+
+    \  \"nombreCliente\": \"Ana Torres\",\r
+
+    \  \"nombreProducto\": \"Vitamina C\",\r
+
+    \  \"cantidad\": 2,\r
+
+    \  \"precio\": 12.50,\r
+
+    \  \"metodoPago\": \"TARJETA\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 3000

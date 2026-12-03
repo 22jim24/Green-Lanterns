@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://localhost:5124/api/Ventas/5
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 5000

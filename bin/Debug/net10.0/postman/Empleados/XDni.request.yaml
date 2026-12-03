@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:5124/api/Empleados/76549871
+method: GET
+order: 2000

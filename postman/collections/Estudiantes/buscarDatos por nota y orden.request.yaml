@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:5251/api/estudiantes/buscar?notaMinima=13&orden=nota
+method: GET
+queryParams:
+  notaMinima: "13"
+  orden: nota
+order: 7000

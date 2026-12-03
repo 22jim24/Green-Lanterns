@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:5124/api/Cliente/75889900
+method: DELETE
+order: 6000

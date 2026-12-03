@@ -35,7 +35,7 @@ Farmacia/
 │   ├── Venta/
 │   │   ├── CreateVenta.cs
 │   │   └── UpdateVenta.cs
-│   ├── jwt/ 
+│   ├── jwt/
 │   │   ├──LoginRequest.cs
 │   │   ├──RegistroRequest.cs
 │   │   └──TokenResponse.cs
@@ -48,7 +48,7 @@ Farmacia/
 │   └── ManejoErrores.cs
 ├── Migrations/
 │   ├── 20261116232251_Inicial.cs
-│   ├── 20261116232251_Inicial.Designer.cs 
+│   ├── 20261116232251_Inicial.Designer.cs
 │   ├── 20261117044759_RelacionClienteVentas.cs
 │   ├── 20261117044759_RelacionClienteVentas.Designer.cs
 │   ├── 20261120030340_AgregarIdentity.cs
@@ -85,9 +85,9 @@ Farmacia/
 │       ├── IReVenta.cs
 │       └── ReVentaRam.cs
 ├── Servicios/
-│   ├── Jwt2/ 
+│   ├── Jwt2/
 │   │   ├── ServicioAutenticacion.cs
-│   │   └── ServicioToken.cs      
+│   │   └── ServicioToken.cs
 │   ├── serviceCliente.cs
 │   ├── serviceEmpleados.cs
 │   ├── serviceProducto.cs

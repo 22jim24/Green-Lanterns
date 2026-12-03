@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:5124/api/Empleados/74859612
+method: DELETE
+body:
+  type: json
+  content: ""
+order: 6000

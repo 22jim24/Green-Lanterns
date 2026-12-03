@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:5251/api/estudiantes
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"dni\": \"76543210\",\r
+
+    \  \"nombre\": \"Carla Mendoza\",\r
+
+    \  \"nota\": 17\r
+
+    }"
+order: 10000

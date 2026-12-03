@@ -39,6 +39,7 @@ public class VentasController(ServicioVentas servicio) : ControllerBase
         return Ok(actualizado);
     }
 
+    [Authorize(Roles = $"{RolesSistema.Admin},{RolesSistema.Empleado}")]
     [HttpDelete("{idVenta}")]
     public IActionResult Eliminar(int idVenta)
     {

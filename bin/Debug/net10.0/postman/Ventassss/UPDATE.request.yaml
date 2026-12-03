@@ -1,0 +1,27 @@
+$kind: http-request
+url: http://localhost:5124/api/Ventas/5
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"idVenta\": 5,\r
+
+    \  \"clienteDni\": \"72451234\",\r
+
+    \  \"nombreCliente\": \"Ana Torres\",\r
+
+    \  \"nombreProducto\": \"Vitamina C + Zinc\",\r
+
+    \  \"cantidad\": 4,\r
+
+    \  \"precio\": 10.50,\r
+
+    \  \"metodoPago\": \"YAPE_PLIN\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 4000

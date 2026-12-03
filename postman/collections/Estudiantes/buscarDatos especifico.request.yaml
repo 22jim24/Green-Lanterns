@@ -1,0 +1,6 @@
+$kind: http-request
+url: http://localhost:5251/api/estudiantes/buscar?nombre=ana
+method: GET
+queryParams:
+  nombre: ana
+order: 6000

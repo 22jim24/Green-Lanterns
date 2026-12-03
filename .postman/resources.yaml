@@ -1,0 +1,25 @@
+# Use this workspace to collaborate
+workspace:
+  id: f98b87f7-faaf-42f8-85bb-615879e19ad0
+
+localResources:
+  collections:
+    - ../bin/Debug/net10.0/postman/Cliente
+    - ../bin/Debug/net10.0/postman/Empleados
+    - ../bin/Debug/net10.0/postman/jwt
+    - ../bin/Debug/net10.0/postman/Producto
+    - ../bin/Debug/net10.0/postman/Proveedor
+    - ../bin/Debug/net10.0/postman/Ventassss
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../bin/Debug/net10.0/postman/Cliente: 56433073-8b08889b-1457-453a-9565-2e051583ac24
+    ../bin/Debug/net10.0/postman/Empleados: 56433073-55c25a63-1a70-46f4-ba37-eeb1a5074ca9
+    ../bin/Debug/net10.0/postman/jwt: 56433073-09b9dfa7-e323-4cb4-b628-785a4e04120d
+    ../bin/Debug/net10.0/postman/Producto: 56433073-9bb1140e-ec4d-43a4-afdc-52161426fa38
+    ../bin/Debug/net10.0/postman/Proveedor: 56433073-03edb9f1-8e41-4088-8953-9766ec68879c
+    ../bin/Debug/net10.0/postman/Ventassss: 56433073-06d4ca6f-350f-4259-a089-19788562d819
+    ../postman/collections/Estudiantes: bed560c0-acb1-4966-82a6-28a9161b66bd
+    ../postman/collections/Farmacia - Roles y Autorizacion (5124): 45d67b0a-a010-4041-afc0-40334e2f09ea

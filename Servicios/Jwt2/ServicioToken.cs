@@ -9,7 +9,7 @@ namespace Farmaco.Servicios;
 
 public class ServicioToken(IConfiguration configuracion)
 {
-    public TokenResponse Generar(IdentityUser usuario)
+    public TokenResponse Generar(IdentityUser usuario, IList<string> roles)
     {
         List<Claim> claims =
         [
@@ -17,6 +17,11 @@ public class ServicioToken(IConfiguration configuracion)
             new(ClaimTypes.Name, usuario.UserName!),
             new(ClaimTypes.Email, usuario.Email!)
         ];
+
+        foreach (string rol in roles)
+        {
+            claims.Add(new(ClaimTypes.Role, rol));
+        }
 
         SymmetricSecurityKey clave = new(Encoding.UTF8.GetBytes(configuracion["Jwt:Clave"]!));
         SigningCredentials credenciales = new(clave, SecurityAlgorithms.HmacSha256);

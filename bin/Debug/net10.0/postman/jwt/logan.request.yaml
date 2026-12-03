@@ -1,0 +1,21 @@
+$kind: http-request
+url: http://localhost:5124/api/auth/login
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"correo\": \"carlos@farmaco.com\",\r
+
+    \  \"clave\": \"clave123\"\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: "//pm.collectionVariables.set(\"token\", pm.response.json().token);\r
+
+      \r
+
+      pm.globals.set(\"token\", pm.response.json().token);"
+    language: text/javascript
+order: 2000

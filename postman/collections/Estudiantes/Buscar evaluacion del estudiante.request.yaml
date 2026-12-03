@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:5251/api/estudiantes/70112233/detalle
+method: GET
+order: 2000

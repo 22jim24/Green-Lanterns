@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:5251/api/auth/roles
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"correo\": \"ana@idat.edu.pe\",\r
+
+    \    \"rol\": \"Docente\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 16000

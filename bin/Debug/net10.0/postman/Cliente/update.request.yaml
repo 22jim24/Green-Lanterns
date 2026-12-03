@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://localhost:5124/api/Cliente/75889900
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"nombre\": \"Andrés Eduardo\",\r
+
+    \  \"apellido\": \"Salazar Ríos\",\r
+
+    \  \"correo\": \"andres.rios@gmail.com\",\r
+
+    \  \"telefono\": \"911223344\",\r
+
+    \  \"puntosConseguidos\": 60\r
+
+    }"
+order: 5000

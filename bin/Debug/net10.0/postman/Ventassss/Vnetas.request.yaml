@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:5124/api/ventas
+method: GET
+order: 1000

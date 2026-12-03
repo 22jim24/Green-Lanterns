@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:5251/api/estudiantes/70112233/evaluaciones
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"descripcion\": \"Práctica 1\",\r
+
+    \    \"puntaje\": 15\r
+
+    }"
+order: 11000

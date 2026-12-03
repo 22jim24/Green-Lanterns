@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:5124/api/Cliente/00000000
+method: GET
+order: 7000

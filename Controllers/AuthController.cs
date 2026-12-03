@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Farmaco.Dtos;
 using Farmaco.Servicios;
+using Farmaco.Modelos;
 
 namespace Farmaco.Controllers;
 
@@ -23,12 +24,21 @@ public class AuthController(ServicioAutenticacion servicio) : ControllerBase
         return Ok(await servicio.LoginAsync(request));
     }
 
-    [Authorize]
+
     [HttpGet("yo")]
-    public ActionResult<UsuarioResponse> Yo()
+    public ActionResult<PerfilResponse> Yo()
     {
         string id = User.FindFirstValue(ClaimTypes.NameIdentifier)!;
         string correo = User.FindFirstValue(ClaimTypes.Email)!;
-        return Ok(new UsuarioResponse(id, correo));
+        List<string> roles = User.FindAll(ClaimTypes.Role).Select(c => c.Value).ToList();
+
+        return Ok(new PerfilResponse(id, correo, roles));
+    }
+
+    [Authorize(Roles = RolesSistema.Admin)]
+    [HttpPost("roles")]
+    public async Task<ActionResult<PerfilResponse>> AsignarRol(AsignarRolRequest request)
+    {
+        return Ok(await servicio.AsignarRolAsync(request));
     }
 }

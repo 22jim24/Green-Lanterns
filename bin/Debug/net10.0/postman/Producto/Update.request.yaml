@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:5124/api/Producto/Cloroformo
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"nombre\": \"Cloroformo\",\r
+
+    \  \"precio\": 3.50,\r
+
+    \  \"stock\": 9\r
+
+    }"
+order: 4000

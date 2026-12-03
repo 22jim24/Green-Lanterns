@@ -42,6 +42,7 @@ builder.Services.AddIdentityCore<IdentityUser>(opciones =>
     opciones.Password.RequireUppercase = false;
     opciones.User.RequireUniqueEmail = true;
 })
+.AddRoles<IdentityRole>() // <-- NUEVO
 .AddEntityFrameworkStores<AppDbContext>();
 
 builder.Services.AddScoped<ServicioToken>();
@@ -87,9 +88,9 @@ var app = builder.Build();
 // Crear la base de datos y cargar datos iniciales (HasData) si no existe
 using (IServiceScope scope = app.Services.CreateScope())
 {
-    AppDbContext contexto =
-    scope.ServiceProvider.GetRequiredService<AppDbContext>();
+    AppDbContext contexto = scope.ServiceProvider.GetRequiredService<AppDbContext>();
     contexto.Database.Migrate();
+    await InicializadorSeguridad.EjecutarAsync(scope.ServiceProvider, app.Configuration); // <-- NUEVO
 }
 
 app.UseMiddleware<ManejoErroresMiddleware>();
